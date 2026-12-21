@@ -1,9 +1,13 @@
-"""The Blanket Appeal — a one-sentence excuse for sleeping through an alarm."""
+"""The Blanket Appeal — a courtroom excuse for sleeping through an alarm.
+
+The alarm sounds, the blanket appeals, and the pillow, presiding,
+grants the only verdict a snooze button ever wanted.
+"""
 
 import os
 
 ENTRY = (
-    "My alarm went off, but my blanket filed an appeal "
+    "My alarm went off, but my blanket filed an appeal, "
     "and the judge\u2014my pillow\u2014granted a nine-minute stay."
 )
 
